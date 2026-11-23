@@ -1,0 +1,23 @@
+[Unit]
+Description=AutoClip Web Backend (FastAPI)
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/autoclip
+Environment=PYTHONPATH=/opt/autoclip/vendor/ac-deps:/opt/autoclip/vendor/autoclip/upstream
+Environment=AC_ROOT=/opt/autoclip
+Environment=AUTOCLIP_BIN=/opt/autoclip/scripts/deploy/autoclip-bin.prod.sh
+Environment=AUTOCLIP_DATA_DIR=/opt/autoclip/data/liverun
+Environment=LLM_PROVIDER=openai
+Environment=OPENAI_BASE_URL=http://127.0.0.1:8765/v1
+Environment=API_OPENAI_API_KEY=local-stub-test-key
+Environment=API_MODEL_NAME=stub-local-model
+ExecStart=/usr/bin/python3 -m uvicorn server.app:app --host 127.0.0.1 --port 8000
+Restart=always
+RestartSec=3
+StandardOutput=append:/opt/autoclip/data/logs/backend.log
+StandardError=append:/opt/autoclip/data/logs/backend.log
+
+[Install]
+WantedBy=multi-user.target

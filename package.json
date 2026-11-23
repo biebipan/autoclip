@@ -1,0 +1,31 @@
+{
+  "name": "autoclip-web",
+  "private": true,
+  "version": "1.0.0",
+  "description": "AutoClip Web 化：不用装环境，贴一条长视频，点两下，出各平台短片",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc -b --pretty false",
+    "fixtures": "node scripts/make-fixtures.mjs",
+    "demo": "node scripts/build-demo.mjs",
+    "verify": "node scripts/verify.mjs"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0"
+  },
+  "devDependencies": {
+    "@expo-google-fonts/noto-sans-sc": "^0.4.4",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "ffmpeg-static": "^5.2.0",
+    "ffprobe-static": "^3.1.0",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  }
+}

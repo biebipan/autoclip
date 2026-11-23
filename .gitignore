@@ -1,0 +1,9 @@
+node_modules/
+data/
+__pycache__/
+*.pyc
+*.tsbuildinfo
+.venv/
+vendor/
+evidence/
+.agentflow/

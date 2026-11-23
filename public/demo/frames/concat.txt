@@ -1,0 +1,14 @@
+file '/workspace/public/demo/frames/01-home.png'
+duration 20
+file '/workspace/public/demo/frames/02-input.png'
+duration 30
+file '/workspace/public/demo/frames/02-input.png'
+duration 30
+file '/workspace/public/demo/frames/03-processing.png'
+duration 25
+file '/workspace/public/demo/frames/05-results-cards.png'
+duration 30
+file '/workspace/public/demo/frames/04-results-top.png'
+duration 30
+file '/workspace/public/demo/frames/06-guide.png'
+duration 15

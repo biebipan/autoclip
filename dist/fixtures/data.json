@@ -1,0 +1,259 @@
+{
+  "clips": [
+    {
+      "clipId": "douyin_1",
+      "platform": "douyin",
+      "aspectRatio": "9:16",
+      "durationSec": 10,
+      "thumbnailUrl": "/fixtures/thumbs/douyin_1.jpg",
+      "videoUrl": "/fixtures/clips/douyin_1.mp4",
+      "title": "示例短片 1 · 抖音 · 访谈高光",
+      "description": "这是一条用于界面与演示展示的示例短片，模拟从一条长视频中拆出的「抖音」高光片段。真实使用时，这里会是自动挑选并包装后的成片。",
+      "hashtags": [
+        "示例数据",
+        "抖音",
+        "长视频拆条"
+      ],
+      "score": 93,
+      "rank": 1
+    },
+    {
+      "clipId": "douyin_2",
+      "platform": "douyin",
+      "aspectRatio": "9:16",
+      "durationSec": 10,
+      "thumbnailUrl": "/fixtures/thumbs/douyin_2.jpg",
+      "videoUrl": "/fixtures/clips/douyin_2.mp4",
+      "title": "示例短片 2 · 抖音 · 访谈高光",
+      "description": "这是一条用于界面与演示展示的示例短片，模拟从一条长视频中拆出的「抖音」高光片段。真实使用时，这里会是自动挑选并包装后的成片。",
+      "hashtags": [
+        "示例数据",
+        "抖音",
+        "长视频拆条"
+      ],
+      "score": 86,
+      "rank": 2
+    },
+    {
+      "clipId": "douyin_3",
+      "platform": "douyin",
+      "aspectRatio": "9:16",
+      "durationSec": 10,
+      "thumbnailUrl": "/fixtures/thumbs/douyin_3.jpg",
+      "videoUrl": "/fixtures/clips/douyin_3.mp4",
+      "title": "示例短片 3 · 抖音 · 访谈高光",
+      "description": "这是一条用于界面与演示展示的示例短片，模拟从一条长视频中拆出的「抖音」高光片段。真实使用时，这里会是自动挑选并包装后的成片。",
+      "hashtags": [
+        "示例数据",
+        "抖音",
+        "长视频拆条"
+      ],
+      "score": 79,
+      "rank": 3
+    },
+    {
+      "clipId": "xiaohongshu_1",
+      "platform": "xiaohongshu",
+      "aspectRatio": "9:16",
+      "durationSec": 10,
+      "thumbnailUrl": "/fixtures/thumbs/xiaohongshu_1.jpg",
+      "videoUrl": "/fixtures/clips/xiaohongshu_1.mp4",
+      "title": "示例短片 1 · 小红书 · 访谈高光",
+      "description": "这是一条用于界面与演示展示的示例短片，模拟从一条长视频中拆出的「小红书」高光片段。真实使用时，这里会是自动挑选并包装后的成片。",
+      "hashtags": [
+        "示例数据",
+        "小红书",
+        "长视频拆条"
+      ],
+      "score": 97,
+      "rank": 1
+    },
+    {
+      "clipId": "xiaohongshu_2",
+      "platform": "xiaohongshu",
+      "aspectRatio": "9:16",
+      "durationSec": 10,
+      "thumbnailUrl": "/fixtures/thumbs/xiaohongshu_2.jpg",
+      "videoUrl": "/fixtures/clips/xiaohongshu_2.mp4",
+      "title": "示例短片 2 · 小红书 · 访谈高光",
+      "description": "这是一条用于界面与演示展示的示例短片，模拟从一条长视频中拆出的「小红书」高光片段。真实使用时，这里会是自动挑选并包装后的成片。",
+      "hashtags": [
+        "示例数据",
+        "小红书",
+        "长视频拆条"
+      ],
+      "score": 90,
+      "rank": 2
+    },
+    {
+      "clipId": "xiaohongshu_3",
+      "platform": "xiaohongshu",
+      "aspectRatio": "9:16",
+      "durationSec": 10,
+      "thumbnailUrl": "/fixtures/thumbs/xiaohongshu_3.jpg",
+      "videoUrl": "/fixtures/clips/xiaohongshu_3.mp4",
+      "title": "示例短片 3 · 小红书 · 访谈高光",
+      "description": "这是一条用于界面与演示展示的示例短片，模拟从一条长视频中拆出的「小红书」高光片段。真实使用时，这里会是自动挑选并包装后的成片。",
+      "hashtags": [
+        "示例数据",
+        "小红书",
+        "长视频拆条"
+      ],
+      "score": 83,
+      "rank": 3
+    },
+    {
+      "clipId": "tiktok_1",
+      "platform": "tiktok",
+      "aspectRatio": "9:16",
+      "durationSec": 10,
+      "thumbnailUrl": "/fixtures/thumbs/tiktok_1.jpg",
+      "videoUrl": "/fixtures/clips/tiktok_1.mp4",
+      "title": "示例短片 1 · TikTok · 访谈高光",
+      "description": "这是一条用于界面与演示展示的示例短片，模拟从一条长视频中拆出的「TikTok」高光片段。真实使用时，这里会是自动挑选并包装后的成片。",
+      "hashtags": [
+        "示例数据",
+        "TikTok",
+        "长视频拆条"
+      ],
+      "score": 105,
+      "rank": 1
+    },
+    {
+      "clipId": "tiktok_2",
+      "platform": "tiktok",
+      "aspectRatio": "9:16",
+      "durationSec": 10,
+      "thumbnailUrl": "/fixtures/thumbs/tiktok_2.jpg",
+      "videoUrl": "/fixtures/clips/tiktok_2.mp4",
+      "title": "示例短片 2 · TikTok · 访谈高光",
+      "description": "这是一条用于界面与演示展示的示例短片，模拟从一条长视频中拆出的「TikTok」高光片段。真实使用时，这里会是自动挑选并包装后的成片。",
+      "hashtags": [
+        "示例数据",
+        "TikTok",
+        "长视频拆条"
+      ],
+      "score": 98,
+      "rank": 2
+    },
+    {
+      "clipId": "tiktok_3",
+      "platform": "tiktok",
+      "aspectRatio": "9:16",
+      "durationSec": 10,
+      "thumbnailUrl": "/fixtures/thumbs/tiktok_3.jpg",
+      "videoUrl": "/fixtures/clips/tiktok_3.mp4",
+      "title": "示例短片 3 · TikTok · 访谈高光",
+      "description": "这是一条用于界面与演示展示的示例短片，模拟从一条长视频中拆出的「TikTok」高光片段。真实使用时，这里会是自动挑选并包装后的成片。",
+      "hashtags": [
+        "示例数据",
+        "TikTok",
+        "长视频拆条"
+      ],
+      "score": 91,
+      "rank": 3
+    },
+    {
+      "clipId": "reels_1",
+      "platform": "reels",
+      "aspectRatio": "9:16",
+      "durationSec": 10,
+      "thumbnailUrl": "/fixtures/thumbs/reels_1.jpg",
+      "videoUrl": "/fixtures/clips/reels_1.mp4",
+      "title": "示例短片 1 · Reels · 访谈高光",
+      "description": "这是一条用于界面与演示展示的示例短片，模拟从一条长视频中拆出的「Reels」高光片段。真实使用时，这里会是自动挑选并包装后的成片。",
+      "hashtags": [
+        "示例数据",
+        "Reels",
+        "长视频拆条"
+      ],
+      "score": 113,
+      "rank": 1
+    },
+    {
+      "clipId": "reels_2",
+      "platform": "reels",
+      "aspectRatio": "9:16",
+      "durationSec": 10,
+      "thumbnailUrl": "/fixtures/thumbs/reels_2.jpg",
+      "videoUrl": "/fixtures/clips/reels_2.mp4",
+      "title": "示例短片 2 · Reels · 访谈高光",
+      "description": "这是一条用于界面与演示展示的示例短片，模拟从一条长视频中拆出的「Reels」高光片段。真实使用时，这里会是自动挑选并包装后的成片。",
+      "hashtags": [
+        "示例数据",
+        "Reels",
+        "长视频拆条"
+      ],
+      "score": 106,
+      "rank": 2
+    },
+    {
+      "clipId": "reels_3",
+      "platform": "reels",
+      "aspectRatio": "9:16",
+      "durationSec": 10,
+      "thumbnailUrl": "/fixtures/thumbs/reels_3.jpg",
+      "videoUrl": "/fixtures/clips/reels_3.mp4",
+      "title": "示例短片 3 · Reels · 访谈高光",
+      "description": "这是一条用于界面与演示展示的示例短片，模拟从一条长视频中拆出的「Reels」高光片段。真实使用时，这里会是自动挑选并包装后的成片。",
+      "hashtags": [
+        "示例数据",
+        "Reels",
+        "长视频拆条"
+      ],
+      "score": 99,
+      "rank": 3
+    },
+    {
+      "clipId": "shorts_1",
+      "platform": "shorts",
+      "aspectRatio": "9:16",
+      "durationSec": 10,
+      "thumbnailUrl": "/fixtures/thumbs/shorts_1.jpg",
+      "videoUrl": "/fixtures/clips/shorts_1.mp4",
+      "title": "示例短片 1 · YouTube Shorts · 访谈高光",
+      "description": "这是一条用于界面与演示展示的示例短片，模拟从一条长视频中拆出的「YouTube Shorts」高光片段。真实使用时，这里会是自动挑选并包装后的成片。",
+      "hashtags": [
+        "示例数据",
+        "Shorts",
+        "长视频拆条"
+      ],
+      "score": 121,
+      "rank": 1
+    },
+    {
+      "clipId": "shorts_2",
+      "platform": "shorts",
+      "aspectRatio": "9:16",
+      "durationSec": 10,
+      "thumbnailUrl": "/fixtures/thumbs/shorts_2.jpg",
+      "videoUrl": "/fixtures/clips/shorts_2.mp4",
+      "title": "示例短片 2 · YouTube Shorts · 访谈高光",
+      "description": "这是一条用于界面与演示展示的示例短片，模拟从一条长视频中拆出的「YouTube Shorts」高光片段。真实使用时，这里会是自动挑选并包装后的成片。",
+      "hashtags": [
+        "示例数据",
+        "Shorts",
+        "长视频拆条"
+      ],
+      "score": 114,
+      "rank": 2
+    },
+    {
+      "clipId": "shorts_3",
+      "platform": "shorts",
+      "aspectRatio": "9:16",
+      "durationSec": 10,
+      "thumbnailUrl": "/fixtures/thumbs/shorts_3.jpg",
+      "videoUrl": "/fixtures/clips/shorts_3.mp4",
+      "title": "示例短片 3 · YouTube Shorts · 访谈高光",
+      "description": "这是一条用于界面与演示展示的示例短片，模拟从一条长视频中拆出的「YouTube Shorts」高光片段。真实使用时，这里会是自动挑选并包装后的成片。",
+      "hashtags": [
+        "示例数据",
+        "Shorts",
+        "长视频拆条"
+      ],
+      "score": 107,
+      "rank": 3
+    }
+  ]
+}

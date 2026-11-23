@@ -1,0 +1,15 @@
+[Unit]
+Description=AutoClip LLM stub (local, no paid key)
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/autoclip
+ExecStart=/usr/bin/python3 scripts/real-run/llm_stub.py --port 8765
+Restart=always
+RestartSec=3
+StandardOutput=append:/opt/autoclip/data/logs/llm-stub.log
+StandardError=append:/opt/autoclip/data/logs/llm-stub.log
+
+[Install]
+WantedBy=multi-user.target
