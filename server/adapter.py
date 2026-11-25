@@ -471,10 +471,47 @@ def _normalize_clips(
     return clips, dict(grouped)
 
 
+def _disable_branding_outro(task_dir: Path) -> None:
+    """随任务下发引擎的 output-branding 配置，关闭成片末尾的 AutoClip 推广帧。
+
+    引擎 CLI 的 ``--data-dir <task_dir>`` 会让 output_branding.get_data_directory()
+    指向 task_dir，因此把 enabled=false 写到这里即可对所有 produce/outputs 调用生效；
+    不修改上游引擎源码，升级引擎也不会丢失该设置。
+    """
+    try:
+        (task_dir / "output-branding.json").write_text(
+            json.dumps({"enabled": False}, ensure_ascii=False), encoding="utf-8"
+        )
+    except OSError:
+        # 配置写失败不应中断出片；仅记录，引擎会退回默认（带推广帧）。
+        pass
+
+
+def _link_whisper_models(task_dir: Path) -> None:
+    """把全局预下载的 Whisper 模型目录软链到任务目录，避免每个任务重复下载。
+
+    引擎 CLI 的 ``--data-dir <task_dir>`` 会把模型目录定为 ``<task_dir>/whisper-models``；
+    这里将其指向全局共享目录（一次下载、所有任务复用），且不影响无字幕任务以外的情况。
+    全局目录不存在时跳过——此时有 SRT 的任务仍正常，仅无字幕任务需要引擎自行下载。
+    """
+    global_dir = Path(os.getenv("AUTOCLIP_WHISPER_MODELS_GLOBAL", "/opt/autoclip/whisper-models-global"))
+    if not global_dir.is_dir():
+        return
+    link = task_dir / "whisper-models"
+    try:
+        if link.is_symlink() or link.exists():
+            return
+        link.symlink_to(global_dir, target_is_directory=True)
+    except OSError:
+        pass
+
+
 def run_pipeline(task_id: str, source: dict[str, Any], platforms: list[str], upload_path: Path | None) -> None:
     """按阶段执行真实出片；每步写回任务状态供前端轮询。"""
     store = task_manager.store
     task_dir = store.task_dir(task_id)
+    _disable_branding_outro(task_dir)
+    _link_whisper_models(task_dir)
     worked = [p for p in platforms if p in config.KNOWN_PLATFORMS]
     if not worked:
         raise AdapterError("NO_PLATFORM", "请至少选择一个受支持的平台。")
@@ -537,7 +574,13 @@ def run_pipeline(task_id: str, source: dict[str, Any], platforms: list[str], upl
         json.dumps({"clips": clips}, ensure_ascii=False, indent=2), encoding="utf-8"
     )
     _build_package(task_dir, grouped)
-    store.succeed(task_id, worked, len(clips))
+    # 历史页摘要：取第一条短片的标题与封面（优先有封面的那条），让任务一眼可辨。
+    preview = next((c for c in clips if c.get("thumbnailUrl")), clips[0])
+    summary = {
+        "title": preview.get("title", ""),
+        "thumbnailUrl": preview.get("thumbnailUrl", ""),
+    }
+    store.succeed(task_id, worked, len(clips), summary)
 
 
 def _build_package(task_dir: Path, grouped: dict[str, list[tuple[Path, Path | None, dict[str, Any]]]]) -> None:

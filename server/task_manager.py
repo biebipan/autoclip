@@ -147,7 +147,13 @@ class TaskStore:
         task["message"] = zh_message
         self.save(task)
 
-    def succeed(self, task_id: str, platforms: list[str], clip_count: int) -> None:
+    def succeed(
+        self,
+        task_id: str,
+        platforms: list[str],
+        clip_count: int,
+        summary: dict[str, Any] | None = None,
+    ) -> None:
         task = self.get(task_id)
         if not task:
             return
@@ -155,7 +161,13 @@ class TaskStore:
         task["stage"] = "done"
         task["progress"] = 100
         task["message"] = "短片已生成"
-        task["resultSummary"] = {"platforms": platforms, "clipCount": clip_count}
+        result = {"platforms": platforms, "clipCount": clip_count}
+        if summary:
+            # 历史页用第一条短片标题与封面缩略图摘要任务内容，便于辨认。
+            result.update(summary)
+            if summary.get("title"):
+                task["message"] = summary["title"]
+        task["resultSummary"] = result
         self.save(task)
 
 

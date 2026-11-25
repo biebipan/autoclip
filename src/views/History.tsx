@@ -86,9 +86,16 @@ export default function History(): JSX.Element {
             const done = task.status === 'succeeded';
             const platforms = task.resultSummary?.platforms || [];
             const clipCount = task.resultSummary?.clipCount;
+            const title = task.resultSummary?.title || task.message;
+            const thumbnail = task.resultSummary?.thumbnailUrl;
             const target = done ? `/task/${task.taskId}/result` : `/task/${task.taskId}`;
             return (
               <article className="history-item" key={task.taskId}>
+                {thumbnail && (
+                  <Link className="history-thumb" to={target} aria-label={`查看 ${title}`}>
+                    <img src={thumbnail} alt="" loading="lazy" />
+                  </Link>
+                )}
                 <div className="history-main">
                   <div className="history-row-top">
                     <span className={`status-tag status-tag--${task.status}`}>
@@ -96,10 +103,10 @@ export default function History(): JSX.Element {
                     </span>
                     <time dateTime={task.createdAt}>{formatTime(task.createdAt)}</time>
                   </div>
+                  <p className="history-title">{title}</p>
                   <p className="history-task-id">
                     {RESULTS.taskId}：{task.taskId}
                   </p>
-                  <p className="history-message">{task.message}</p>
                   {platforms.length > 0 && (
                     <p className="history-meta">
                       平台：{platforms.map(platformLabel).join('、')}

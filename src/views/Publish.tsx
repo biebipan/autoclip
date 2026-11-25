@@ -236,6 +236,15 @@ export default function Publish(): JSX.Element {
                           <a className="btn btn--ghost btn--small" href={clip.videoUrl} download>
                             {PUBLISH.downloadVideo}
                           </a>
+                          {clip.thumbnailUrl && (
+                            <a
+                              className="btn btn--ghost btn--small"
+                              href={clip.thumbnailUrl}
+                              download={`autoclip-${clip.clipId}-封面.jpg`}
+                            >
+                              {PUBLISH.downloadThumbnail}
+                            </a>
+                          )}
                           <button
                             type="button"
                             className={`btn btn--small ${marks[clip.clipId] ? 'btn--primary' : 'btn--ghost'}`}

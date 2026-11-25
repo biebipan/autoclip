@@ -20,7 +20,12 @@ export type Task = {
   message: string;
   createdAt: string;
   error?: TaskError;
-  resultSummary?: { platforms: string[]; clipCount: number };
+  resultSummary?: {
+    platforms: string[];
+    clipCount: number;
+    title?: string;
+    thumbnailUrl?: string;
+  };
 };
 
 export type Clip = {

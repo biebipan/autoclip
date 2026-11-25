@@ -81,6 +81,8 @@ export const RESULTS = {
   downloadHint: '发布包为 ZIP，内含视频、封面和标题/简介/话题文案。',
   descriptionMissing: '简介未提供，发布前请补充。',
   hashtagsMissing: '话题未提供，发布前请补充。',
+  downloadVideo: '单独下载视频',
+  downloadThumbnail: '下载封面',
 };
 
 export const DEMO = {
@@ -197,6 +199,7 @@ export const PUBLISH = {
   copyCopy: '复制发布文案',
   copied: '已复制',
   downloadVideo: '下载视频',
+  downloadThumbnail: '下载封面',
   markPublished: '标记已发布',
   marked: '已发布',
   unmark: '取消标记',

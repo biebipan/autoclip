@@ -59,8 +59,17 @@ export default function ClipCard({ clip, platformLabel }: Props): JSX.Element {
             {copied ? RESULTS.copied : RESULTS.copy}
           </button>
           <a className="btn btn--ghost btn--small" href={clip.videoUrl} download>
-            单独下载视频
+            {RESULTS.downloadVideo}
           </a>
+          {clip.thumbnailUrl && (
+            <a
+              className="btn btn--ghost btn--small"
+              href={clip.thumbnailUrl}
+              download={`autoclip-${clip.clipId}-封面.jpg`}
+            >
+              {RESULTS.downloadThumbnail}
+            </a>
+          )}
         </div>
       </div>
     </article>
