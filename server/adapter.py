@@ -44,7 +44,7 @@ def _log(task_id: str, text: str) -> None:
         fh.write(text.rstrip() + "\n")
 
 
-def _run_cli(args: list[str], task_id: str, cwd: Path, timeout: int = 3600) -> str:
+def _run_cli(args: list[str], task_id: str, cwd: Path, timeout: int = 5400) -> str:
     if not shutil.which(config.AUTOCLIP_BIN):
         raise AdapterError("ENGINE_MISSING", "出片引擎未安装或未配置，请联系服务管理员。")
     full = [config.AUTOCLIP_BIN, *args]
